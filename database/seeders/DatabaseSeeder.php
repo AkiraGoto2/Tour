@@ -2,9 +2,11 @@
 
 namespace Database\Seeders;
 
+use App\Models\Tour;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\Hash;
 
 class DatabaseSeeder extends Seeder
 {
@@ -15,11 +17,41 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // User::factory(10)->create();
+
+        Tour::insert([
+            'title'=>'Тур по китаю',
+            'date'=>'2026-01-01',
+            'price'=>'1200',
+            'image'=>'resources/images/tour1.jpg',
+        ]);
+
+        Tour::insert([
+            'title'=>'Тур по Франции',
+            'date'=>'2026-01-06',
+            'price'=>'1900',
+            'image'=>'resources/images/tour2.jpg',
+        ]);
+
+        Tour::insert([
+            'title'=>'Тур по Британии',
+            'date'=>'2026-01-03',
+            'price'=>'2300',
+            'image'=>'resources/images/tour3.jpg',
+        ]);
+
 
         User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
+            'name' => 'admin',
+            'middlename' => 'admin ',
+            'lastname' => 'admin ',
+
+            'tel' => '8 999 999 99 99',
+            
+            'email' => 'admin@example.com',
+            'login' => 'admin',
+
+            'password' => Hash::make('administrator'),
+            'role'=>'admin',
         ]);
     }
 }
