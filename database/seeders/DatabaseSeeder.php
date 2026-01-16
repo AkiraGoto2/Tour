@@ -39,6 +39,27 @@ class DatabaseSeeder extends Seeder
             'image'=>'resources/images/tour3.jpg',
         ]);
 
+        Tour::insert([
+            'title'=>'Тур по Британии',
+            'date'=>'2026-01-03',
+            'price'=>'2300',
+            'image'=>'resources/images/tour4.jpg',
+        ]);
+
+        Tour::insert([
+            'title'=>'Тур по Британии',
+            'date'=>'2026-01-03',
+            'price'=>'2300',
+            'image'=>'resources/images/tour5.jpg',
+        ]);
+
+        Tour::insert([
+            'title'=>'Тур по Британии',
+            'date'=>'2026-01-03',
+            'price'=>'2300',
+            'image'=>'resources/images/tour6.jpg',
+        ]);
+
 
         User::factory()->create([
             'name' => 'admin',
