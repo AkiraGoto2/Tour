@@ -2,17 +2,18 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\Turs;
+use App\Models\Tour;
 use Illuminate\Http\Request;
 
-class TursController extends Controller
+class TourController extends Controller
 {
     /**
      * Display a listing of the resource.
      */
     public function index()
     {
-        //
+        $tours=Tour::all(); //все туры храним в $tours
+        return view('welcome', compact('tours')); //че показываем, че передаем 
     }
 
     /**
@@ -34,7 +35,7 @@ class TursController extends Controller
     /**
      * Display the specified resource.
      */
-    public function show(Turs $turs)
+    public function show(Tour $tour)
     {
         //
     }
@@ -42,7 +43,7 @@ class TursController extends Controller
     /**
      * Show the form for editing the specified resource.
      */
-    public function edit(Turs $turs)
+    public function edit(Tour $tour)
     {
         //
     }
@@ -50,7 +51,7 @@ class TursController extends Controller
     /**
      * Update the specified resource in storage.
      */
-    public function update(Request $request, Turs $turs)
+    public function update(Request $request, Tour $tour)
     {
         //
     }
@@ -58,7 +59,7 @@ class TursController extends Controller
     /**
      * Remove the specified resource from storage.
      */
-    public function destroy(Turs $turs)
+    public function destroy(Tour $tour)
     {
         //
     }
